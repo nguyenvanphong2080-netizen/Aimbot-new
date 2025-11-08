@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Free Fire</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="login-screen">
+    <div class="login-box">
+        <h2>Đăng Nhập</h2>
+        <p>Admin sinh tháng mấy?</p>
+        <input type="password" id="admin-answer" placeholder="Nhập câu trả lời...">
+        <button id="login-btn">Vào Menu</button>
+        <p id="error-msg"></p>
+    </div>
+</div>
+
+<div id="menu-screen" class="hidden">
+    <div class="sidebar">
+        <button class="menu-btn" onclick="showSection('aimbot')">Aimbot</button>
+        <button class="menu-btn" onclick="showSection('sens')">Sensitivity</button>
+        <button class="menu-btn" onclick="showSection('nhay')">Nhạy</button>
+        <button class="menu-btn" onclick="showSection('buff')">Buff Màn</button>
+        <button class="menu-btn" onclick="showSection('fps')">Tăng FPS</button>
+        <button class="menu-btn open-ff" onclick="openFF()">Mở Free Fire</button>
+    </div>
+
+    <div class="content">
+        <div id="aimbot" class="panel">AIMLOCK / AIM UMP / AIM M1887 / AIM MP40</div>
+        <div id="sens" class="panel hidden">NHẠY GAME / NHẠY X2 / BUFF FPS GAME</div>
+        <div id="nhay" class="panel hidden">Chỉnh độ nhạy kéo tâm</div>
+        <div id="buff" class="panel hidden">Tăng sáng, Chống rung, Mượt cảm ứng</div>
+        <div id="fps" class="panel hidden">Tăng FPS lên 90-120 tuỳ thiết bị</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
